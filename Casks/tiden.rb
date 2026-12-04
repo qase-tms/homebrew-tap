@@ -8,25 +8,25 @@ cask "tiden" do
     end
   end
 
-  version "0.63.0"
+  version "0.63.2"
 
   on_macos do
     on_arm do
-      sha256 "e879797e146ce95c7623542e6af0688f15d12808eae23a1d317913ecfe8c9120"
+      sha256 "705768d2cf1373334b65618cf52186674aab8e06925d7632c30160eb266b9af4"
       url "https://github.com/qase-tms/homebrew-tap/releases/download/v#{version}/tiden_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "30044f1710ce12d1db59ca3f518ecdd061c7709f738b3241570a2c2aa3655822"
+      sha256 "3c407b7b8b1ad1040c2e0b46e73aceb2fc9cd32e8a831afb5a883d5fee5fd21c"
       url "https://github.com/qase-tms/homebrew-tap/releases/download/v#{version}/tiden_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ce4383c49d397c00d7f2b63677acdfb4d8d2d6a7810589a746e2bcf742a66594"
+      sha256 "0eeff8d62ea1cba8ae31d2f1e3a9f24e6d4aea8665d9d48aea405f7b653f4723"
       url "https://github.com/qase-tms/homebrew-tap/releases/download/v#{version}/tiden_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b209f2ee284a78d789626ab74b0625111a0f225aa589c4f353fd4f8a19fe91ff"
+      sha256 "4328eaa6bfae9e7ab6e5f97e8ef4facf6fbc08278a18d2e5b1cb3e8af306bb45"
       url "https://github.com/qase-tms/homebrew-tap/releases/download/v#{version}/tiden_linux_amd64.tar.gz"
     end
   end
